@@ -2,12 +2,12 @@
   "version": 1,
   "seeded": true,
   "seeded_at": "2026-09-09T04:40:42+00:00",
-  "last_run_at": "2026-11-29T09:55:33+00:00",
-  "runs": 382,
-  "announced_total": 7683,
+  "last_run_at": "2026-11-29T18:34:00+00:00",
+  "runs": 383,
+  "announced_total": 7684,
   "etags": {
-    "simplify_2027": "W/\"2ecb8d5130216ea07a21352c53b8251a13f4ad89a891123e03058a670793500e\"",
-    "vansh_2027": "W/\"47dc645f46b1619d2bf8283525d5262eaedadc904abc5403766a3bc4fde5c422\"",
+    "simplify_2027": "W/\"edf44da42395082c967c89a571749c69d57e509366706fbf17368fe5d1fc0e35\"",
+    "vansh_2027": "W/\"91186fbc9649eb31c1a232b915d109b211517014fedd5f99d1246f30fa697afe\"",
     "underclassmen": "W/\"c7ea1337aa4d655757293a5f7a58e10c6dfc1d732167dd00338cfb6df83001ff\""
   },
   "seen_uids": [
@@ -22497,6 +22497,7 @@
     "vansh_2027:1026c810-c164-4212-b162-cc4482482cc9",
     "vansh_2027:10414bf0-707f-49f4-94b0-50fad2bf3a34",
     "vansh_2027:10650a14-859e-42bd-9fa4-ac96e0758dbf",
+    "vansh_2027:106cd4a6-03be-43d8-b43f-48655a7c5711",
     "vansh_2027:1089f88c-b03e-44ac-8aba-2fabe5383d82",
     "vansh_2027:10a4c1fc-00fd-4484-a2cb-67f889fde2c0",
     "vansh_2027:10d76254-f589-4948-92c7-9f21b073f3dd",
@@ -45690,6 +45691,7 @@
     "wurl|data engineering intern",
     "wurl|data science intern",
     "wwe|intern content systems engineer",
+    "wyvern|data science intern",
     "x development|2026 phd master s residency machine learning software engineering bellwether",
     "x development|2026 phd residency computer vision tapestry",
     "x development|2026 phd residency earth scientist ai resident early stage project",
