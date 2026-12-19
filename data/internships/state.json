@@ -2,12 +2,12 @@
   "version": 1,
   "seeded": true,
   "seeded_at": "2026-09-09T04:40:42+00:00",
-  "last_run_at": "2026-12-19T20:57:00+00:00",
-  "runs": 430,
-  "announced_total": 9490,
+  "last_run_at": "2026-12-19T23:47:05+00:00",
+  "runs": 431,
+  "announced_total": 9491,
   "etags": {
-    "simplify_2027": "W/\"92d589a3abd7b2c797bb9284c44bfe2b5edd38a827892dd35dc98760a55d47db\"",
-    "vansh_2027": "W/\"5199ed6d8340f7b08e4bfce27483870898d7bda4edec600feeb86636fa1dd22c\"",
+    "simplify_2027": "W/\"6519ecea5bce34be80744e69578e4cdd485e640c2c597dc82082b8fed7d8a773\"",
+    "vansh_2027": "W/\"fc1b2344bbecd8e1077eb114f45103f1396f4197a452d7c9c89b15e59eb5ab43\"",
     "underclassmen": "W/\"c7ea1337aa4d655757293a5f7a58e10c6dfc1d732167dd00338cfb6df83001ff\""
   },
   "seen_uids": [
@@ -23841,6 +23841,7 @@
     "vansh_2027:0dc592d8-6980-40bb-8eba-e6d394e9325c",
     "vansh_2027:0df1956d-5647-49d5-be9a-d3b711914eef",
     "vansh_2027:0df51a0e-d9fa-466a-a91f-330f30e81f1d",
+    "vansh_2027:0e13c4de-5885-4d94-b665-b8a58df97f8e",
     "vansh_2027:0e4ca12b-f42d-4f4b-9c21-6c993650f361",
     "vansh_2027:0e507b5e-48e5-4181-beb7-529d5afb3369",
     "vansh_2027:0e58ec01-42e2-4e53-99e7-f82a65df176c",
@@ -44585,6 +44586,7 @@
     "servicenow|senior outbound product manager intern",
     "servicenow|servicenow futures summit intern",
     "servicenow|software engineer intern",
+    "setpoint medical corporation|software firmware engineering co op",
     "seurat technologies|data ai ml intern",
     "seurat technologies|electro optics intern",
     "seurat technologies|software engineer intern",
