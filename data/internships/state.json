@@ -2,12 +2,12 @@
   "version": 1,
   "seeded": true,
   "seeded_at": "2026-09-09T04:40:42+00:00",
-  "last_run_at": "2026-12-20T03:55:00+00:00",
-  "runs": 432,
-  "announced_total": 9491,
+  "last_run_at": "2026-12-20T09:57:17+00:00",
+  "runs": 433,
+  "announced_total": 9492,
   "etags": {
-    "simplify_2027": "W/\"c23e7681aba2e768178e29ed9dbdd965c4139a1f1ad328fb416e12bd00a67491\"",
-    "vansh_2027": "W/\"efe28f9410e3aa2cf41c291d15027a5538fb1421828ebe77ba807f2deee49c0e\"",
+    "simplify_2027": "W/\"661064cacb2ab458449982ea0b0c3287210b195a328b94320f209ecff4d747ee\"",
+    "vansh_2027": "W/\"d7f2a0b6bb920bf96f39dcbd871b15b3af96ad14b5fdc3217bf07f65db04beb7\"",
     "underclassmen": "W/\"c7ea1337aa4d655757293a5f7a58e10c6dfc1d732167dd00338cfb6df83001ff\""
   },
   "seen_uids": [
@@ -23872,6 +23872,7 @@
     "vansh_2027:114c0fc7-21b3-4ddc-b68b-33efb9e2c439",
     "vansh_2027:11c4e750-f5e2-403f-8961-e679caf51855",
     "vansh_2027:11dcde5c-0d86-47c0-8002-e3613a7df068",
+    "vansh_2027:11fe9f28-3c6a-47ba-9923-0a2c9191e450",
     "vansh_2027:12011286-0eca-4688-8c69-aa283024575d",
     "vansh_2027:12171d05-3363-4c18-a881-e5e4831cf8c4",
     "vansh_2027:12243e5c-7c64-4d17-9472-840926a226d2",
@@ -47988,6 +47989,7 @@
     "umb|it blockchain intern",
     "umb|it quantum intern",
     "umg contingent worker company|data engineer co op",
+    "unanet|ai builder intern",
     "unanet|product operations analyst intern",
     "uncf|hbcu future leaders institute",
     "uncf|target scholars program first year hbcu",
