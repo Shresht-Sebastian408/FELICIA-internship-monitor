@@ -2,12 +2,12 @@
   "version": 1,
   "seeded": true,
   "seeded_at": "2026-09-09T04:40:42+00:00",
-  "last_run_at": "2026-12-19T23:47:05+00:00",
-  "runs": 431,
+  "last_run_at": "2026-12-20T03:55:00+00:00",
+  "runs": 432,
   "announced_total": 9491,
   "etags": {
-    "simplify_2027": "W/\"6519ecea5bce34be80744e69578e4cdd485e640c2c597dc82082b8fed7d8a773\"",
-    "vansh_2027": "W/\"fc1b2344bbecd8e1077eb114f45103f1396f4197a452d7c9c89b15e59eb5ab43\"",
+    "simplify_2027": "W/\"c23e7681aba2e768178e29ed9dbdd965c4139a1f1ad328fb416e12bd00a67491\"",
+    "vansh_2027": "W/\"efe28f9410e3aa2cf41c291d15027a5538fb1421828ebe77ba807f2deee49c0e\"",
     "underclassmen": "W/\"c7ea1337aa4d655757293a5f7a58e10c6dfc1d732167dd00338cfb6df83001ff\""
   },
   "seen_uids": [
