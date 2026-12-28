@@ -2,12 +2,12 @@
   "version": 1,
   "seeded": true,
   "seeded_at": "2026-09-09T04:40:42+00:00",
-  "last_run_at": "2026-12-28T01:30:40+00:00",
-  "runs": 465,
-  "announced_total": 10337,
+  "last_run_at": "2026-12-28T08:46:03+00:00",
+  "runs": 466,
+  "announced_total": 10338,
   "etags": {
-    "simplify_2027": "W/\"fe37173cff254c7997cdd27c388a90c9906acb8d8ea63596bcbb48a005cf83be\"",
-    "vansh_2027": "W/\"58976600eb825d12c60524e2f88229c347d644d852d6a94da9801a22ec0b1936\"",
+    "simplify_2027": "W/\"d7f0f618828649da8b9bc5890e526c17bf3086e6af8c0833c1bafd7aa7cb035a\"",
+    "vansh_2027": "W/\"c195ca21cd11ce4a45e0f73825c162954523962e514ee5cafc388a7cf8bb60b9\"",
     "underclassmen": "W/\"c7ea1337aa4d655757293a5f7a58e10c6dfc1d732167dd00338cfb6df83001ff\""
   },
   "seen_uids": [
@@ -27133,6 +27133,7 @@
     "vansh_2027:f5e91aa3-cfb9-4e02-bc8b-049375cdcdfa",
     "vansh_2027:f5f5bdd2-3872-4666-a6f1-8f3db5fe1b3e",
     "vansh_2027:f6099bea-9ed7-413e-86e7-7fba64ef78ef",
+    "vansh_2027:f65e4b76-d8c0-45dd-a83f-5603eda793ff",
     "vansh_2027:f672e76e-4bf5-43d6-ae2e-3fcd30855994",
     "vansh_2027:f67f152e-6809-4737-a601-b243cdc87619",
     "vansh_2027:f6bee7f0-c09f-4897-95a8-ff4c77569025",
@@ -45779,6 +45780,7 @@
     "sargent lundy|ai automation intern enterprise data analytics",
     "sargent lundy|ai automation intern summer 2026",
     "sargent lundy|ai automation intern summer 2027",
+    "sargent lundy|cyber security intern",
     "sargent lundy|it infrastructure cloud operations intern",
     "sargent lundy|software engineer intern",
     "sargent lundy|software engineer intern summer 2027",
