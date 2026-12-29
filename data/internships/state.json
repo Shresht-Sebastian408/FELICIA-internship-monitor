@@ -2,12 +2,12 @@
   "version": 1,
   "seeded": true,
   "seeded_at": "2026-09-09T04:40:42+00:00",
-  "last_run_at": "2026-12-29T02:49:59+00:00",
-  "runs": 468,
-  "announced_total": 10478,
+  "last_run_at": "2026-12-29T10:30:38+00:00",
+  "runs": 469,
+  "announced_total": 10479,
   "etags": {
-    "simplify_2027": "W/\"882e4273b48130902e95c18221d97102e1f793568b3b3f6678337c24ba8828b6\"",
-    "vansh_2027": "W/\"d064a8bea26a5effa161a4c013a82b561e74beb7573e8ec43e5066a6d3716d43\"",
+    "simplify_2027": "W/\"bf34b251d7b9f2bf6069d74fdc4cbf64d4bfdf4e6759b7dee02efa80f12d8b73\"",
+    "vansh_2027": "W/\"b48d9e4889306b61d663945236b5a0e3ab6339de7f9280a5a96364018d6a51bb\"",
     "underclassmen": "W/\"c7ea1337aa4d655757293a5f7a58e10c6dfc1d732167dd00338cfb6df83001ff\""
   },
   "seen_uids": [
@@ -27347,6 +27347,7 @@
     "vansh_2027:fda644f9-9e8e-4e5c-83ef-6b1594a172ff",
     "vansh_2027:fdb2c607-14e1-40eb-affe-d200f49fba8c",
     "vansh_2027:fdeab650-7006-457b-99bb-269f6cf250a6",
+    "vansh_2027:fdfe14c1-7230-423d-81d5-af70fa54f53e",
     "vansh_2027:fe3e86cb-f9d2-403c-8b03-7bf601c9a6ed",
     "vansh_2027:fe45eb56-b7cd-4a3b-ba7a-8ab5fd2a1ed4",
     "vansh_2027:fe4aa64a-759d-4467-b857-075b39410758",
@@ -51327,6 +51328,7 @@
     "xometry|marketing analytics intern",
     "xona space systems|software engineer intern engineering productivity",
     "xona space|software engineering intern engineering productivity",
+    "xpansiv|devops intern",
     "xpansiv|product management intern ai products",
     "xpeng motors|ai agent data pipeline intern",
     "xpeng motors|ai infrastructure onboard performance intern",
